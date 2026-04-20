@@ -41,3 +41,11 @@ yarn-error.log*
 next-env.d.ts
 
 /app/generated/prisma
+
+# Ignore personal Claude Code settings
+.claude/settings.local.json
+*.local.md
+
+# Ignore temporary or generated files
+.claude/commands/
+.claude/epics/
