@@ -33,11 +33,13 @@ export default function GithubLoginButton() {
       }}
       onMouseEnter={(e) => {
         (e.currentTarget as HTMLElement).style.background = "#30363D";
-        (e.currentTarget as HTMLElement).style.borderColor = "rgba(255,255,255,0.2)";
+        (e.currentTarget as HTMLElement).style.borderColor =
+          "rgba(255,255,255,0.2)";
       }}
       onMouseLeave={(e) => {
         (e.currentTarget as HTMLElement).style.background = "#21262D";
-        (e.currentTarget as HTMLElement).style.borderColor = "rgba(255,255,255,0.12)";
+        (e.currentTarget as HTMLElement).style.borderColor =
+          "rgba(255,255,255,0.12)";
       }}
     >
       <GithubIcon />

@@ -10,7 +10,9 @@ export const metadata: Metadata = {
 
 export default function LandingPage() {
   return (
-    <main style={{ minHeight: "100vh", background: "#0D1117", color: "#E6EDF3" }}>
+    <main
+      style={{ minHeight: "100vh", background: "#0D1117", color: "#E6EDF3" }}
+    >
       {/* ── NAV ──────────────────────────────────────────────────────────── */}
       <nav
         style={{
@@ -41,11 +43,24 @@ export default function LandingPage() {
             }}
           >
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-              <path d="M3 4.5L8 2L13 4.5V8C13 11 8 14 8 14C8 14 3 11 3 8V4.5Z" stroke="white" strokeWidth="1.5" strokeLinejoin="round" />
-              <path d="M6 8L7.5 9.5L10.5 6.5" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+              <path
+                d="M3 4.5L8 2L13 4.5V8C13 11 8 14 8 14C8 14 3 11 3 8V4.5Z"
+                stroke="white"
+                strokeWidth="1.5"
+                strokeLinejoin="round"
+              />
+              <path
+                d="M6 8L7.5 9.5L10.5 6.5"
+                stroke="white"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
             </svg>
           </div>
-          <span style={{ fontWeight: 700, fontSize: 17, letterSpacing: "-0.02em" }}>
+          <span
+            style={{ fontWeight: 700, fontSize: 17, letterSpacing: "-0.02em" }}
+          >
             Social<span style={{ color: "#A78BFA" }}>CodeX</span>
           </span>
         </div>
@@ -102,7 +117,8 @@ export default function LandingPage() {
             width: "100%",
             maxWidth: 800,
             height: 500,
-            background: "radial-gradient(ellipse 80% 60% at 50% 0%, rgba(124,58,237,0.22) 0%, transparent 70%)",
+            background:
+              "radial-gradient(ellipse 80% 60% at 50% 0%, rgba(124,58,237,0.22) 0%, transparent 70%)",
             pointerEvents: "none",
           }}
         />
@@ -116,8 +132,10 @@ export default function LandingPage() {
               linear-gradient(90deg, rgba(124,58,237,0.04) 1px, transparent 1px)
             `,
             backgroundSize: "48px 48px",
-            maskImage: "radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 80%)",
-            WebkitMaskImage: "radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 80%)",
+            maskImage:
+              "radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 80%)",
+            WebkitMaskImage:
+              "radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 80%)",
             pointerEvents: "none",
           }}
         />
@@ -139,7 +157,15 @@ export default function LandingPage() {
               fontWeight: 500,
             }}
           >
-            <span style={{ display: "inline-block", width: 7, height: 7, borderRadius: "50%", background: "#22C55E" }} />
+            <span
+              style={{
+                display: "inline-block",
+                width: 7,
+                height: 7,
+                borderRadius: "50%",
+                background: "#22C55E",
+              }}
+            />
             Now in public beta — free forever for students
           </div>
 
@@ -173,11 +199,20 @@ export default function LandingPage() {
               margin: "0 auto 48px",
             }}
           >
-            GitHub + LeetCode + tech feed + profile — unified and auto-updating. No more juggling 5 platforms to prove your skills.
+            GitHub + LeetCode + tech feed + profile — unified and auto-updating.
+            No more juggling 5 platforms to prove your skills.
           </p>
 
           {/* CTA buttons */}
-          <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 14, flexWrap: "wrap" }}>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              gap: 14,
+              flexWrap: "wrap",
+            }}
+          >
             <Link
               href="/login"
               id="cta-get-started"
@@ -198,7 +233,13 @@ export default function LandingPage() {
             >
               Get started free
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path d="M3 8H13M9 4L13 8L9 12" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                <path
+                  d="M3 8H13M9 4L13 8L9 12"
+                  stroke="white"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
               </svg>
             </Link>
             <Link
@@ -222,15 +263,35 @@ export default function LandingPage() {
           </div>
 
           {/* Social proof */}
-          <div style={{ marginTop: 48, display: "flex", alignItems: "center", justifyContent: "center", gap: 24, flexWrap: "wrap" }}>
+          <div
+            style={{
+              marginTop: 48,
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              gap: 24,
+              flexWrap: "wrap",
+            }}
+          >
             {[
               { emoji: "🧑‍💻", stat: "2,400+", label: "developers" },
               { emoji: "⭐", stat: "4.9/5", label: "on Product Hunt" },
               { emoji: "🔗", stat: "5 platforms", label: "unified" },
             ].map(({ emoji, stat, label }) => (
-              <div key={stat} style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 14, color: "#6E7681" }}>
+              <div
+                key={stat}
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: 8,
+                  fontSize: 14,
+                  color: "#6E7681",
+                }}
+              >
                 <span style={{ fontSize: 18 }}>{emoji}</span>
-                <span style={{ fontWeight: 700, color: "#E6EDF3" }}>{stat}</span>{" "}
+                <span style={{ fontWeight: 700, color: "#E6EDF3" }}>
+                  {stat}
+                </span>{" "}
                 {label}
               </div>
             ))}
@@ -239,9 +300,18 @@ export default function LandingPage() {
       </section>
 
       {/* ── FEATURE CARDS ────────────────────────────────────────────────── */}
-      <section style={{ padding: "0 24px 100px", maxWidth: 1100, margin: "0 auto" }}>
+      <section
+        style={{ padding: "0 24px 100px", maxWidth: 1100, margin: "0 auto" }}
+      >
         <div style={{ textAlign: "center", marginBottom: 60 }}>
-          <h2 style={{ fontSize: 32, fontWeight: 700, letterSpacing: "-0.025em", marginBottom: 12 }}>
+          <h2
+            style={{
+              fontSize: 32,
+              fontWeight: 700,
+              letterSpacing: "-0.025em",
+              marginBottom: 12,
+            }}
+          >
             Everything a dev needs — combined
           </h2>
           <p style={{ fontSize: 16, color: "#8B949E" }}>
@@ -272,7 +342,14 @@ export default function LandingPage() {
         }}
       >
         <div style={{ maxWidth: 900, margin: "0 auto", textAlign: "center" }}>
-          <h2 style={{ fontSize: 28, fontWeight: 700, letterSpacing: "-0.02em", marginBottom: 12 }}>
+          <h2
+            style={{
+              fontSize: 28,
+              fontWeight: 700,
+              letterSpacing: "-0.02em",
+              marginBottom: 12,
+            }}
+          >
             Set up in under 2 minutes
           </h2>
           <p style={{ color: "#8B949E", marginBottom: 56 }}>
@@ -289,8 +366,24 @@ export default function LandingPage() {
             }}
           >
             {steps.map((step, i) => (
-              <div key={i} style={{ display: "flex", alignItems: "center", flexWrap: "wrap" }}>
-                <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 12, width: 180, padding: "0 12px" }}>
+              <div
+                key={i}
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  flexWrap: "wrap",
+                }}
+              >
+                <div
+                  style={{
+                    display: "flex",
+                    flexDirection: "column",
+                    alignItems: "center",
+                    gap: 12,
+                    width: 180,
+                    padding: "0 12px",
+                  }}
+                >
                   <div
                     style={{
                       width: 52,
@@ -306,11 +399,34 @@ export default function LandingPage() {
                   >
                     {step.icon}
                   </div>
-                  <div style={{ fontWeight: 600, fontSize: 14, color: "#E6EDF3" }}>{step.title}</div>
-                  <div style={{ fontSize: 13, color: "#6E7681", textAlign: "center", lineHeight: 1.5 }}>{step.desc}</div>
+                  <div
+                    style={{ fontWeight: 600, fontSize: 14, color: "#E6EDF3" }}
+                  >
+                    {step.title}
+                  </div>
+                  <div
+                    style={{
+                      fontSize: 13,
+                      color: "#6E7681",
+                      textAlign: "center",
+                      lineHeight: 1.5,
+                    }}
+                  >
+                    {step.desc}
+                  </div>
                 </div>
                 {i < steps.length - 1 && (
-                  <div style={{ color: "#30363D", fontSize: 24, padding: "0 4px", alignSelf: "flex-start", marginTop: 14 }}>→</div>
+                  <div
+                    style={{
+                      color: "#30363D",
+                      fontSize: 24,
+                      padding: "0 4px",
+                      alignSelf: "flex-start",
+                      marginTop: 14,
+                    }}
+                  >
+                    →
+                  </div>
                 )}
               </div>
             ))}
@@ -319,12 +435,32 @@ export default function LandingPage() {
       </section>
 
       {/* ── STATS STRIP ──────────────────────────────────────────────────── */}
-      <section style={{ padding: "72px 24px", maxWidth: 900, margin: "0 auto" }}>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: 40, textAlign: "center" }}>
+      <section
+        style={{ padding: "72px 24px", maxWidth: 900, margin: "0 auto" }}
+      >
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))",
+            gap: 40,
+            textAlign: "center",
+          }}
+        >
           {statsStrip.map(({ value, label }) => (
             <div key={label}>
-              <div style={{ fontSize: 36, fontWeight: 800, color: "#A78BFA", letterSpacing: "-0.03em" }}>{value}</div>
-              <div style={{ fontSize: 14, color: "#6E7681", marginTop: 6 }}>{label}</div>
+              <div
+                style={{
+                  fontSize: 36,
+                  fontWeight: 800,
+                  color: "#A78BFA",
+                  letterSpacing: "-0.03em",
+                }}
+              >
+                {value}
+              </div>
+              <div style={{ fontSize: 14, color: "#6E7681", marginTop: 6 }}>
+                {label}
+              </div>
             </div>
           ))}
         </div>
@@ -344,12 +480,20 @@ export default function LandingPage() {
           style={{
             position: "absolute",
             inset: 0,
-            background: "radial-gradient(ellipse 60% 80% at 50% 100%, rgba(124,58,237,0.14) 0%, transparent 70%)",
+            background:
+              "radial-gradient(ellipse 60% 80% at 50% 100%, rgba(124,58,237,0.14) 0%, transparent 70%)",
             pointerEvents: "none",
           }}
         />
         <div style={{ position: "relative", maxWidth: 600, margin: "0 auto" }}>
-          <h2 style={{ fontSize: "clamp(28px, 5vw, 42px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: 16 }}>
+          <h2
+            style={{
+              fontSize: "clamp(28px, 5vw, 42px)",
+              fontWeight: 800,
+              letterSpacing: "-0.03em",
+              marginBottom: 16,
+            }}
+          >
             Ready to own your dev identity?
           </h2>
           <p style={{ color: "#8B949E", fontSize: 16, marginBottom: 36 }}>
@@ -380,7 +524,13 @@ export default function LandingPage() {
       </section>
 
       {/* ── FOOTER ───────────────────────────────────────────────────────── */}
-      <footer style={{ borderTop: "1px solid rgba(255,255,255,0.07)", padding: "28px 24px", textAlign: "center" }}>
+      <footer
+        style={{
+          borderTop: "1px solid rgba(255,255,255,0.07)",
+          padding: "28px 24px",
+          textAlign: "center",
+        }}
+      >
         <p style={{ fontSize: 13, color: "#6E7681" }}>
           © 2026 SocialCodeX · Built by developers, for developers
         </p>
@@ -405,7 +555,11 @@ const featureCards = [
     accentBg: "rgba(124,58,237,0.08)",
     title: "Coding Streak Tracker",
     desc: "Track your LeetCode grind with a problem-solved donut chart, daily streaks, and a per-difficulty breakdown.",
-    bullets: ["Easy / Medium / Hard split", "Daily streak counter", "Weekly leaderboard"],
+    bullets: [
+      "Easy / Medium / Hard split",
+      "Daily streak counter",
+      "Weekly leaderboard",
+    ],
   },
   {
     icon: "📡",
@@ -413,14 +567,30 @@ const featureCards = [
     accentBg: "rgba(59,130,246,0.08)",
     title: "Tech Feed Curated for Devs",
     desc: "A single feed of DEV.to articles, Hacker News trending links, and posts from developers you follow.",
-    bullets: ["DEV.to articles", "Hacker News trending", "Posts from followees"],
+    bullets: [
+      "DEV.to articles",
+      "Hacker News trending",
+      "Posts from followees",
+    ],
   },
 ];
 
 const steps = [
-  { icon: "🔐", title: "Sign in with GitHub", desc: "One click OAuth, we only read public data." },
-  { icon: "⚙️", title: "Add your handles", desc: "Connect LeetCode, DEV.to, and Twitter." },
-  { icon: "✨", title: "Your profile is live", desc: "Share your unified dev page instantly." },
+  {
+    icon: "🔐",
+    title: "Sign in with GitHub",
+    desc: "One click OAuth, we only read public data.",
+  },
+  {
+    icon: "⚙️",
+    title: "Add your handles",
+    desc: "Connect LeetCode, DEV.to, and Twitter.",
+  },
+  {
+    icon: "✨",
+    title: "Your profile is live",
+    desc: "Share your unified dev page instantly.",
+  },
 ];
 
 const statsStrip = [

@@ -4,7 +4,8 @@ import GithubLoginButton from "../_components/GithubLoginButton";
 
 export const metadata: Metadata = {
   title: "Sign in — SocialCodeX",
-  description: "Sign in with GitHub to access your unified developer profile on SocialCodeX.",
+  description:
+    "Sign in with GitHub to access your unified developer profile on SocialCodeX.",
 };
 
 export default function LoginPage() {
@@ -32,7 +33,8 @@ export default function LoginPage() {
           width: 600,
           height: 600,
           borderRadius: "50%",
-          background: "radial-gradient(circle, rgba(124,58,237,0.12) 0%, transparent 70%)",
+          background:
+            "radial-gradient(circle, rgba(124,58,237,0.12) 0%, transparent 70%)",
           pointerEvents: "none",
         }}
       />
@@ -60,11 +62,29 @@ export default function LoginPage() {
           }}
         >
           <svg width="18" height="18" viewBox="0 0 16 16" fill="none">
-            <path d="M3 4.5L8 2L13 4.5V8C13 11 8 14 8 14C8 14 3 11 3 8V4.5Z" stroke="white" strokeWidth="1.5" strokeLinejoin="round" />
-            <path d="M6 8L7.5 9.5L10.5 6.5" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            <path
+              d="M3 4.5L8 2L13 4.5V8C13 11 8 14 8 14C8 14 3 11 3 8V4.5Z"
+              stroke="white"
+              strokeWidth="1.5"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M6 8L7.5 9.5L10.5 6.5"
+              stroke="white"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
           </svg>
         </div>
-        <span style={{ fontWeight: 700, fontSize: 20, color: "#E6EDF3", letterSpacing: "-0.02em" }}>
+        <span
+          style={{
+            fontWeight: 700,
+            fontSize: 20,
+            color: "#E6EDF3",
+            letterSpacing: "-0.02em",
+          }}
+        >
           Social<span style={{ color: "#A78BFA" }}>CodeX</span>
         </span>
       </Link>
@@ -111,9 +131,13 @@ export default function LoginPage() {
             margin: "24px 0",
           }}
         >
-          <div style={{ flex: 1, height: 1, background: "rgba(255,255,255,0.08)" }} />
+          <div
+            style={{ flex: 1, height: 1, background: "rgba(255,255,255,0.08)" }}
+          />
           <span style={{ fontSize: 12, color: "#484F58" }}>or</span>
-          <div style={{ flex: 1, height: 1, background: "rgba(255,255,255,0.08)" }} />
+          <div
+            style={{ flex: 1, height: 1, background: "rgba(255,255,255,0.08)" }}
+          />
         </div>
 
         {/* Email (coming soon) */}
@@ -148,19 +172,40 @@ export default function LoginPage() {
           }}
         >
           <span style={{ fontSize: 16, flexShrink: 0, marginTop: 1 }}>🔒</span>
-          <p style={{ fontSize: 13, color: "#8B949E", lineHeight: 1.55, margin: 0 }}>
-            <strong style={{ color: "#22C55E" }}>We only read your public GitHub data.</strong>{" "}
+          <p
+            style={{
+              fontSize: 13,
+              color: "#8B949E",
+              lineHeight: 1.55,
+              margin: 0,
+            }}
+          >
+            <strong style={{ color: "#22C55E" }}>
+              We only read your public GitHub data.
+            </strong>{" "}
             No private repos, no write access, no selling — ever.
           </p>
         </div>
       </div>
 
       {/* Footer */}
-      <p style={{ marginTop: 32, fontSize: 13, color: "#484F58", textAlign: "center" }}>
+      <p
+        style={{
+          marginTop: 32,
+          fontSize: 13,
+          color: "#484F58",
+          textAlign: "center",
+        }}
+      >
         By continuing, you agree to our{" "}
-        <a href="#" style={{ color: "#6E7681", textDecoration: "underline" }}>Terms</a>{" "}
+        <a href="#" style={{ color: "#6E7681", textDecoration: "underline" }}>
+          Terms
+        </a>{" "}
         and{" "}
-        <a href="#" style={{ color: "#6E7681", textDecoration: "underline" }}>Privacy Policy</a>.
+        <a href="#" style={{ color: "#6E7681", textDecoration: "underline" }}>
+          Privacy Policy
+        </a>
+        .
       </p>
     </main>
   );

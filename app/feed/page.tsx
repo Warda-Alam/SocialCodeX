@@ -5,7 +5,12 @@ import type { Metadata } from "next";
 import { NavBar } from "../_components/NavBar";
 import { UserSidebar } from "../_components/UserSidebar";
 import { FeedCard } from "../_components/FeedCard";
-import { mockFeed, mockTrending, mockSuggestedDevs, FeedItem } from "../_lib/mockData";
+import {
+  mockFeed,
+  mockTrending,
+  mockSuggestedDevs,
+  FeedItem,
+} from "../_lib/mockData";
 
 type FilterType = "all" | "devto" | "hackernews" | "user";
 
@@ -18,7 +23,7 @@ export default function FeedPage() {
 
   const toggleFollow = (id: string) => {
     setSuggestedDevs((devs) =>
-      devs.map((d) => (d.id === id ? { ...d, following: !d.following } : d))
+      devs.map((d) => (d.id === id ? { ...d, following: !d.following } : d)),
     );
   };
 
@@ -39,10 +44,33 @@ export default function FeedPage() {
         <UserSidebar />
 
         {/* ── MAIN FEED ───────────────────────────────────────────────── */}
-        <main style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 20 }}>
+        <main
+          style={{
+            flex: 1,
+            minWidth: 0,
+            display: "flex",
+            flexDirection: "column",
+            gap: 20,
+          }}
+        >
           {/* Feed header + filter tabs */}
-          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 12 }}>
-            <h1 style={{ fontSize: 20, fontWeight: 700, color: "#E6EDF3", letterSpacing: "-0.02em" }}>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "space-between",
+              flexWrap: "wrap",
+              gap: 12,
+            }}
+          >
+            <h1
+              style={{
+                fontSize: 20,
+                fontWeight: 700,
+                color: "#E6EDF3",
+                letterSpacing: "-0.02em",
+              }}
+            >
               Your Feed
             </h1>
 
@@ -107,11 +135,13 @@ export default function FeedPage() {
             }}
             onMouseEnter={(e) => {
               (e.currentTarget as HTMLElement).style.color = "#E6EDF3";
-              (e.currentTarget as HTMLElement).style.borderColor = "rgba(255,255,255,0.16)";
+              (e.currentTarget as HTMLElement).style.borderColor =
+                "rgba(255,255,255,0.16)";
             }}
             onMouseLeave={(e) => {
               (e.currentTarget as HTMLElement).style.color = "#8B949E";
-              (e.currentTarget as HTMLElement).style.borderColor = "rgba(255,255,255,0.08)";
+              (e.currentTarget as HTMLElement).style.borderColor =
+                "rgba(255,255,255,0.08)";
             }}
           >
             Load more posts
@@ -153,7 +183,9 @@ export default function FeedPage() {
                     cursor: "pointer",
                   }}
                 >
-                  <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                  <div
+                    style={{ display: "flex", alignItems: "center", gap: 8 }}
+                  >
                     <span
                       style={{
                         fontSize: 11,
@@ -166,15 +198,24 @@ export default function FeedPage() {
                       {i + 1}
                     </span>
                     <span
-                      style={{ fontSize: 14, color: "#E6EDF3", fontWeight: 500 }}
-                      onMouseEnter={(e) => ((e.target as HTMLElement).style.color = "#A78BFA")}
-                      onMouseLeave={(e) => ((e.target as HTMLElement).style.color = "#E6EDF3")}
+                      style={{
+                        fontSize: 14,
+                        color: "#E6EDF3",
+                        fontWeight: 500,
+                      }}
+                      onMouseEnter={(e) =>
+                        ((e.target as HTMLElement).style.color = "#A78BFA")
+                      }
+                      onMouseLeave={(e) =>
+                        ((e.target as HTMLElement).style.color = "#E6EDF3")
+                      }
                     >
                       #{tag}
                     </span>
                   </div>
                   <span style={{ fontSize: 12, color: "#484F58" }}>
-                    {posts >= 1000 ? `${(posts / 1000).toFixed(1)}k` : posts} posts
+                    {posts >= 1000 ? `${(posts / 1000).toFixed(1)}k` : posts}{" "}
+                    posts
                   </span>
                 </div>
               ))}
@@ -204,13 +245,29 @@ export default function FeedPage() {
                   <img
                     src={dev.avatar}
                     alt={dev.name}
-                    style={{ width: 36, height: 36, borderRadius: "50%", flexShrink: 0 }}
+                    style={{
+                      width: 36,
+                      height: 36,
+                      borderRadius: "50%",
+                      flexShrink: 0,
+                    }}
                   />
                   <div style={{ flex: 1, minWidth: 0 }}>
-                    <div style={{ fontSize: 13, fontWeight: 600, color: "#E6EDF3", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    <div
+                      style={{
+                        fontSize: 13,
+                        fontWeight: 600,
+                        color: "#E6EDF3",
+                        whiteSpace: "nowrap",
+                        overflow: "hidden",
+                        textOverflow: "ellipsis",
+                      }}
+                    >
                       {dev.name}
                     </div>
-                    <div style={{ fontSize: 12, color: "#6E7681" }}>{dev.bio}</div>
+                    <div style={{ fontSize: 12, color: "#6E7681" }}>
+                      {dev.bio}
+                    </div>
                   </div>
                   <button
                     onClick={() => toggleFollow(dev.id)}

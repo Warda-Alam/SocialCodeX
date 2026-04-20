@@ -9,7 +9,14 @@ type FeatureCardProps = {
   bullets: string[];
 };
 
-export default function FeatureCard({ icon, accent, accentBg, title, desc, bullets }: FeatureCardProps) {
+export default function FeatureCard({
+  icon,
+  accent,
+  accentBg,
+  title,
+  desc,
+  bullets,
+}: FeatureCardProps) {
   return (
     <div
       style={{
@@ -25,7 +32,8 @@ export default function FeatureCard({ icon, accent, accentBg, title, desc, bulle
         (e.currentTarget as HTMLElement).style.transform = "translateY(-3px)";
       }}
       onMouseLeave={(e) => {
-        (e.currentTarget as HTMLElement).style.borderColor = "rgba(255,255,255,0.08)";
+        (e.currentTarget as HTMLElement).style.borderColor =
+          "rgba(255,255,255,0.08)";
         (e.currentTarget as HTMLElement).style.transform = "translateY(0)";
       }}
     >
@@ -45,11 +53,45 @@ export default function FeatureCard({ icon, accent, accentBg, title, desc, bulle
       >
         {icon}
       </div>
-      <h3 style={{ fontWeight: 700, fontSize: 18, marginBottom: 10, letterSpacing: "-0.01em" }}>{title}</h3>
-      <p style={{ fontSize: 14, color: "#8B949E", lineHeight: 1.65, marginBottom: 18 }}>{desc}</p>
-      <ul style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: 8 }}>
+      <h3
+        style={{
+          fontWeight: 700,
+          fontSize: 18,
+          marginBottom: 10,
+          letterSpacing: "-0.01em",
+        }}
+      >
+        {title}
+      </h3>
+      <p
+        style={{
+          fontSize: 14,
+          color: "#8B949E",
+          lineHeight: 1.65,
+          marginBottom: 18,
+        }}
+      >
+        {desc}
+      </p>
+      <ul
+        style={{
+          listStyle: "none",
+          display: "flex",
+          flexDirection: "column",
+          gap: 8,
+        }}
+      >
         {bullets.map((b) => (
-          <li key={b} style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 13, color: "#6E7681" }}>
+          <li
+            key={b}
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: 8,
+              fontSize: 13,
+              color: "#6E7681",
+            }}
+          >
             <span style={{ color: accent, fontSize: 16 }}>✓</span> {b}
           </li>
         ))}
