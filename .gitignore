@@ -49,3 +49,4 @@ next-env.d.ts
 # Ignore temporary or generated files
 .claude/commands/
 .claude/epics/
+".claude/settings.local.json" 
